@@ -1,0 +1,7 @@
+Texto ElianaPuta
+Inteiro 78
+Inteiro 56676
+Inteiro 67
+Double 95857.08
+Double 0.575776
+Inteiro 4645
